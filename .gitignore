@@ -1,0 +1,22 @@
+# Android / Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# IDE
+*.iml
+.idea
+.idea/
+
+# OS
+.DS_Store
+
+# NDK / C++
+.externalNativeBuild/
+.cxx/
+
+# Media / captures
+captures/
